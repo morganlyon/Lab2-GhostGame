@@ -1,9 +1,9 @@
 # CMPS 6100 Lab 02
 ## Answers
 
-**Name:**_________________________
+**Name:**___Morgan_Lyon_________
 
-
-Place all written answers from `lab-02.md` here.
+My map input file: `nola-bar-crawl.txt`
+My map image file: `Map_image.png`
 
 - **1)** Note the names of your map input file and map drawing image here. Pro-move: embed your image here.
